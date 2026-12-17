@@ -1,0 +1,13 @@
+# SkyRoutes Profit Lab – Business Insights
+
+1. **Overall Financial Performance:** Total revenue is approximately 9.4 billion, with total profit of 7.47 billion and operational costs of 1.88 billion.
+
+2. **Most Profitable Routes:** JFK-BOM is the highest-profit route, followed by BOM-JFK, DEL-LHR and MAA-DEL.
+
+3. **Seat Occupancy:** The average occupancy rate is approximately 80.49%, indicating that a substantial proportion of available seats are occupied.
+
+4. **Monthly Profit Trend:** Monthly profit fluctuates throughout the observed period, generally remaining around 0.2–0.3 billion, with a noticeable decline at the final data point.
+
+5. **Revenue vs Operational Cost:** Revenue is higher than operational cost across the routes displayed, indicating positive profitability for those routes.
+
+6. **Geographical Distribution:** The origin map shows flight departure locations distributed across different geographical regions, highlighting the airline's international network.
